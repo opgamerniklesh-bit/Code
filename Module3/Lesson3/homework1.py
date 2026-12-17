@@ -2,6 +2,6 @@ def amount_due (a, b):
     remain = a - b
     print (f"The  amount you get back is: {remain}")
 
-input = float(input("Enter the total amount: "))
+payamount = float(input("Enter the total amount: "))
 pay= float(input("Enter the payment amount: "))
-amount_due(input, pay)
+amount_due(pay, payamount)
